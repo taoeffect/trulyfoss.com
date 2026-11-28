@@ -11,7 +11,7 @@ Apple now decides who is allowed to write software for their computers. And it d
 
 Developers are slowly moving to alternative operating systems. But some of us have not completely abandoned the OS - yet.
 
-This is a list of developers who are straddling a middle ground, giving the aging company one last chance, who do not pay Apple for the privilege of increasing the value of their ecosystem.
+This is a list of apps whose developers are straddling a middle-ground by chosing to not pay Apple's yearly tribute for the privilege of increasing the value of their increasingly locked-down ecosystem.
 
 The hurdles that Apple has imposed on us, we are now forced to pass on to our users.
 
