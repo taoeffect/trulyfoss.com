@@ -17,7 +17,7 @@ The hurdles that Apple has imposed on us, we are now forced to pass on to our us
 
 Instead of our apps opening with a simple double-click, users will now have to brave scary dialogs that warn them that our software is a second-class citizen and could be malware.
 
-That'ss in spite of Apple's documented history of approving and distributing malware through their app stores:
+That's in spite of Apple's documented history of approving and distributing malware through their app stores:
 
 - 2015: [XcodeGhost](https://arstechnica.com/information-technology/2015/09/apple-scrambles-after-40-malicious-xcodeghost-apps-haunt-app-store/)
 - 
