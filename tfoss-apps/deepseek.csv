@@ -1,0 +1,18 @@
+App,Repo,Category,Signature status,How to open
+OpenEmu,OpenEmu/OpenEmu,Emulation,Unsigned - no code signature at all,"Open Anyway in System Settings > Privacy & Security; or right-click > Open on macOS 14 and earlier; or xattr -dr com.apple.quarantine /Applications/OpenEmu.app"
+Background Music,kyleneideck/BackgroundMusic,Audio,Unsigned - ships as a .pkg,"Install the .pkg; README historically said 'not code signed, so you'll have to right-click it and choose Open'; allow audio driver in System Settings > General > Login Items & Extensions"
+RPCS3,RPCS3/rpcs3,Emulation,Ad-hoc signed - not notarized,"Open Anyway; or xattr -dr com.apple.quarantine /Applications/rpcs3.app"
+Dolphin,dolphin-emu/dolphin,Emulation,Developer ID signed - not notarized,"Right-click > Open on macOS 14 and earlier; Open Anyway on 15+"
+LosslessCut,mifi/lossless-cut,Video,Unsigned - not notarized,"Right-click > Open per project site; if reported as damaged, xattr -dr com.apple.quarantine /Applications/LosslessCut.app"
+mpv (community builds),mpv-player/mpv,Video,Not notarized - no paid dev account,"xattr -dr com.apple.quarantine /Applications/mpv.app"
+Homebrew casks,Homebrew/brew,Tooling,Applies quarantine itself since 5.0,"Homebrew 5.0 deprecated --no-quarantine and now quarantines casks; post-install fix: xattr -dr com.apple.quarantine /Applications/Foo.app"
+MacForge,MacEnhance/MacForge,System tweaking,Unsigned + needs SIP partially off,"csrutil enable --without debug --without fs from Recovery; then strip quarantine from the bundle"
+PlayCover,PlayCover/PlayCover,iOS sideloading,Unsigned - SIP off for some features,"csrutil disable in Recovery for some game logins; modern builds run with SIP on for basic use"
+yabai,koekeishiya/yabai,Window management,Needs SIP partially off,"csrutil enable --without debug --without fs; reboot; sudo yabai --install-sa"
+PCSX2,PCSX2/pcsx2,Emulation,Signed and notarized,None needed
+Whisky (community fork),frankea/Whisky,Wine wrapper,Signed and notarized,None needed
+IINA,iina/iina,Video,Signed and notarized,None needed
+HandBrake,HandBrake/HandBrake,Video,Signed and notarized,None needed
+UTM,utmapp/UTM,Virtualization,Signed and notarized,None needed
+OBS Studio,obsproject/obs-studio,Capture,Signed and notarized,None needed
+VLC,videolan/vlc,Video,Signed and notarized,None needed
