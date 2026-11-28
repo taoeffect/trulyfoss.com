@@ -19,14 +19,28 @@ Instead of our apps opening with a simple double-click, users will now have to b
 
 That's in spite of Apple's documented history of approving and distributing malware through their app stores:
 
-- 2015: [XcodeGhost](https://arstechnica.com/information-technology/2015/09/apple-scrambles-after-40-malicious-xcodeghost-apps-haunt-app-store/) - Apple approved a rebranded version of Xcode that turned other developer apps into trojans
-- 
+- 2012: [Find and Call](https://arstechnica.com/gadgets/2012/07/find-and-call-app-becomes-first-trojan-to-appear-on-ios-app-store/) - The first trojan in the App Store. It uploaded the user's address book and sent spam texts to every contact in the user's name
+- 2015: [XcodeGhost](https://arstechnica.com/information-technology/2015/09/apple-scrambles-after-40-malicious-xcodeghost-apps-haunt-app-store/) - Apple approved dozens of apps built with a counterfeit Xcode that turned them into trojans
+- 2015: [Youmi](https://arstechnica.com/information-technology/2015/10/researchers-find-256-ios-apps-that-collect-users-personal-info/) - 256 apps with about 1 million downloads used banned private APIs to collect Apple ID emails, serial numbers and lists of installed apps, and sent them to a server in China
+- 2015: [InstaAgent](https://www.theguardian.com/technology/2015/nov/11/top-ranking-free-app-stole-instagram-passwords) - A top free app in several countries sent Instagram usernames and passwords to its developer's server and posted to accounts without permission
+- 2016: [AceDeceiver](https://unit42.paloaltonetworks.com/acedeceiver-first-ios-trojan-exploiting-apple-drm-design-flaws-to-infect-any-ios-device/) - Three "wallpaper" apps passed App Review at least seven times. A Windows tool then used them to install malware on iPhones that were not jailbroken and to steal Apple IDs
+- 2018: [Adware Doctor](https://www.wired.com/story/adware-doctor-mac-app-store-spyware/) - The #4 paid app in the Mac App Store secretly sent users' browser history to a server in China. Apple removed it only after the press reported it, weeks after researchers warned Apple
+- 2020: [SourMint](https://snyk.io/blog/sourmint-malicious-code-ad-fraud-and-data-leak-in-ios/) - Snyk found that an ad SDK in more than 1,200 App Store apps spied on users' link clicks, stole ad revenue and hid a remote-code-execution backdoor
+- 2021: [Fake Trezor](https://www.macrumors.com/2021/03/30/bitcoin-scam-app-costs-iphone-user-life-savings/) - Approved as a password tool, it became a fake crypto wallet after review. One man lost 17.1 bitcoin, then worth about $600,000
+- 2022: [Facebook login stealers](https://about.fb.com/news/2022/10/protecting-people-from-malicious-account-compromise-apps/) - Meta found more than 400 apps, dozens of them in Apple's App Store, that posed as photo editors, VPNs and business tools to steal Facebook logins
+- 2024: [Fake Rabby Wallet](https://cointelegraph.com/magazine/rabby-scammer-konpyl-crypto-ceo-mountain-victims) - Apple approved a fake wallet before the real Rabby app. It stayed up for days after users reported thefts, and an investigation traced about $1.6 million in losses
+- 2025: [SparkCat](https://www.bleepingcomputer.com/news/mobile/crypto-stealing-apps-found-in-apple-app-store-for-the-first-time/) - The first App Store malware to read users' photos with OCR. It searched screenshots for crypto recovery phrases and uploaded them. Apple removed 11 apps
+- 2025: [Fake Sparrow Wallet](https://www.bleepingcomputer.com/news/apple/apple-sued-over-fake-app-store-crypto-wallet-app-stealing-18m-in-bitcoin/) - Drained about $1.8 million in bitcoin. Victims say Apple put it in curated crypto collections, after the real developer had reported fakes for more than a year
+- 2026: [Fake Ledger Live](https://www.bleepingcomputer.com/news/security/fake-ledger-live-app-on-apples-app-store-stole-95m-in-crypto/) - A fake Mac App Store app stole about $9.5 million from 50 people in a few days
+- 2026: [FakeWallet](https://www.securityweek.com/dozens-of-malicious-crypto-apps-land-in-apple-app-store/) - 26 apps copied Coinbase, MetaMask, Ledger, Trust Wallet and others, then pushed trojanized wallets that stole recovery phrases and private keys
+- 2026: [FomoPeek](https://cointelegraph.com/news/fomopeek-ios-app-580k-crypto-theft) - Signed App Store updates to a crypto app hid iOS kernel exploits. They escaped the sandbox to read the Keychain and data from wallet apps and Apple Notes. Linked to about $580,000 in stolen crypto
+- [And so many more...](https://github.com/taoeffect/trulyfoss.com/tree/master/appstore-malware)
 
 ## Truly Free Open Source Apps
 
 This website keeps a list of all Truly Free Open Source Apps that refuse to take part in Apple's attempt to place all of computing under their lock and key.
 
-If yours is missing, [please send a PR]() to add your name to the end of the list (first-come first-serve, auditing is expensive so not all accepted):
+If yours is missing, [please send a PR]() to add your name to the end of the list. First-come first-serve, auditing is expensive so not all accepted (and if Apple can't do it don't expect volunteers to be perfect. Do your own due diligence, whether for apps on the app store or here. I can only vouch for Dez because it's mine):
 
 1. [Dez](https://github.com/taoeffect/dez/) - The best way to use AI. A plain text editor that doubles as a fully-featured AI multimedia studio.
 2. [NearDrop](https://github.com/grishka/NearDrop) - Receive files from Android phones with Google's Quick Share, right from the Mac menu bar.
