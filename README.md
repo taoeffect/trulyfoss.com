@@ -46,20 +46,20 @@ If yours is missing, [please send a PR]() to add your name to the end of the lis
 2. [NearDrop](https://github.com/grishka/NearDrop) - Receive files from Android phones with Google's Quick Share, right from the Mac menu bar.
 3. [AeroSpace](https://github.com/nikitabobko/AeroSpace) - An i3-like tiling window manager that arranges your windows for you, driven from the keyboard.
 4. [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) - Uses AI to split any song into vocals, drums, bass and other stems.
-5. [Flameshot](https://github.com/flameshot-org/flameshot) - Take screenshots and mark them up with arrows, text, blur and highlights before you share them.
-6. [OpenEmu](https://github.com/OpenEmu/OpenEmu) - A beautiful, easy home for classic console games from dozens of systems.
+5. [Boring Notch](https://github.com/TheBoredTeam/boring.notch) - Turns the MacBook notch into a Dynamic Island-style hub for music, calendar and files.
+6. [Kaset](https://github.com/sozercan/kaset) - A fast, native YouTube Music player for the Mac.
 7. [CompressO](https://github.com/codeforreal1/compressO) - Shrink large videos, images and audio files to a fraction of their size in a few clicks.
-8. [Kaset](https://github.com/sozercan/kaset) - A fast, native YouTube Music player for the Mac.
-9. [MarkText](https://github.com/marktext/marktext) - A clean Markdown editor that shows your formatting as you type.
-10. [Stretchly](https://github.com/hovancik/stretchly) - Reminds you to take short breaks from the screen.
+8. [AppPorts](https://github.com/wzh4869/AppPorts) - Move large apps and their data to an external or network drive to free up space on your Mac.
+9. [Keyviz](https://github.com/mulaRahul/keyviz) - Shows your keystrokes and mouse clicks on screen for tutorials and screen recordings.
+10. [Flameshot](https://github.com/flameshot-org/flameshot) - Take screenshots and mark them up with arrows, text, blur and highlights before you share them.
 11. [batt](https://github.com/charlie0129/batt) - Set a maximum charge level on Apple Silicon MacBooks to make the battery last longer.
-12. [Boring Notch](https://github.com/TheBoredTeam/boring.notch) - Turns the MacBook notch into a Dynamic Island-style hub for music, calendar and files.
-13. [RPCS3](https://github.com/RPCS3/rpcs3) - Play PlayStation 3 games on your Mac.
-14. [ExifCleaner](https://github.com/szTheory/exifcleaner) - Drag and drop photos and files to remove hidden metadata such as GPS location.
-15. [SquirrelDisk](https://github.com/adileo/squirreldisk) - See what fills your disk with an interactive sunburst chart.
-16. [Keyviz](https://github.com/mulaRahul/keyviz) - Shows your keystrokes and mouse clicks on screen for tutorials and screen recordings.
+12. [OpenEmu](https://github.com/OpenEmu/OpenEmu) - A beautiful, easy home for classic console games from dozens of systems.
+13. [Stretchly](https://github.com/hovancik/stretchly) - Reminds you to take short breaks from the screen.
+14. [MarkText](https://github.com/marktext/marktext) - A clean Markdown editor that shows your formatting as you type.
+15. [RPCS3](https://github.com/RPCS3/rpcs3) - Play PlayStation 3 games on your Mac.
+16. [ExifCleaner](https://github.com/szTheory/exifcleaner) - Drag and drop photos and files to remove hidden metadata such as GPS location.
 17. [YTDownloader](https://github.com/aandrew-me/ytDownloader) - Download video and audio from YouTube and hundreds of other sites.
-18. [Lan Mouse](https://github.com/feschber/lan-mouse) - Use one keyboard and mouse across Mac, Windows and Linux computers on your network.
-19. [Notepad Next](https://github.com/dail8859/NotepadNext) - A cross-platform remake of the popular Notepad++ text editor.
-20. [Final2x](https://github.com/EutropicAI/Final2x) - Uses AI to upscale images to a higher resolution.
-21. [X Minecraft Launcher](https://github.com/Voxelum/x-minecraft-launcher) - A Minecraft launcher that installs and manages mods, modpacks and game versions.
+18. [Glance](https://github.com/chamburr/glance) - One Quick Look plugin that previews source code, Markdown, archives and Jupyter notebooks in Finder.
+19. [X Minecraft Launcher](https://github.com/Voxelum/x-minecraft-launcher) - A Minecraft launcher that installs and manages mods, modpacks and game versions.
+20. [Scrcpy GUI](https://github.com/SimonAKing/scrcpy-gui) - Mirror and control your Android phone from your Mac, over USB or Wi-Fi.
+21. [Picocrypt NG](https://github.com/Picocrypt-NG/Picocrypt-NG) - A small, simple and very secure tool to encrypt files and folders.
