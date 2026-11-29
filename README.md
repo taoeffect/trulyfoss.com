@@ -2,7 +2,11 @@ Apple has decided to become the villian in its own 1984 commercial.
 
 The one Steve Jobs smashed with a sledge hammer in his 1984 commercial:
 
-<embed to 1984 commercial>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=VtvjbmoDx-I"><img src="assets/bigbrother.jpg" alt="Apple's 1984 commercial on YouTube" width="640"></a>
+  <br>
+  <a href="https://www.youtube.com/watch?v=VtvjbmoDx-I">Watch on YouTube</a>
+</p>
 
 It is impossible today for developers to write software for macOS without both paying protection money for permission and handing over their personal private information to Apple for KYC purposes.
 
@@ -85,3 +89,23 @@ Projects that meet this definition can show one of these badges in their README,
 <p align="center">
   <a href="assets/tfoss.svg">SVG</a> · <a href="assets/tfoss.png">PNG (1024 × 1024)</a>
 </p>
+
+For a GitHub README, use one of these smaller badges:
+
+<p align="center">
+  <a href="assets/tfoss-badge.svg"><img src="assets/tfoss-badge.svg" alt="TFOSS: truly free open source"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="assets/tfoss-badge-flat.svg"><img src="assets/tfoss-badge-flat.svg" alt="TFOSS: truly free open source"></a>
+</p>
+
+`tfoss-badge.svg`:
+
+```markdown
+[![TFOSS: truly free open source](https://raw.githubusercontent.com/taoeffect/trulyfoss.com/master/assets/tfoss-badge.svg)](https://github.com/taoeffect/trulyfoss.com)
+```
+
+`tfoss-badge-flat.svg`:
+
+```markdown
+[![TFOSS: truly free open source](https://raw.githubusercontent.com/taoeffect/trulyfoss.com/master/assets/tfoss-badge-flat.svg)](https://github.com/taoeffect/trulyfoss.com)
+```
