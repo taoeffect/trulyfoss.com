@@ -40,6 +40,10 @@ That's in spite of Apple's documented history of approving and distributing malw
 
 This website keeps a list of all Truly Free Open Source Apps that refuse to take part in Apple's attempt to place all of computing under their lock and key.
 
+<p align="center">
+  <img src="assets/tfoss.svg" alt="Truly Free Open Source (TFOSS) badge" width="150">
+</p>
+
 If yours is missing, [please send a PR]() to add your name to the end of the list. First-come first-serve, auditing is expensive so not all accepted (and if Apple can't do it don't expect volunteers to be perfect. Do your own due diligence, whether for apps on the app store or here. I can only vouch for Dez because it's mine):
 
 1. [Dez](https://github.com/taoeffect/dez/) - The best way to use AI. A plain text editor that doubles as a fully-featured AI multimedia studio.
@@ -63,3 +67,21 @@ If yours is missing, [please send a PR]() to add your name to the end of the lis
 19. [X Minecraft Launcher](https://github.com/Voxelum/x-minecraft-launcher) - A Minecraft launcher that installs and manages mods, modpacks and game versions.
 20. [Scrcpy GUI](https://github.com/SimonAKing/scrcpy-gui) - Mirror and control your Android phone from your Mac, over USB or Wi-Fi.
 21. [Picocrypt NG](https://github.com/Picocrypt-NG/Picocrypt-NG) - A small, simple and very secure tool to encrypt files and folders.
+
+## TFOSS Badges
+
+"Truly Free Software" or "TFOSS" is software that is "truly free" in the sense of "freedom" and "free will".
+
+It is software published as OSS in an ecosystem that respects the developer's freedom. Requiring developers to (1) pay a fee to publish software and (2) submit themselves to privacy-invading KYC creates a non-free locked-down computing platform that is entirely subject to the will and whims of the platform owners - not that of the developers. Such software cannot be considered TFOSS.
+
+Projects that meet this definition can show one of these badges in their README, on their website, or anywhere else they promote their software:
+
+<p align="center">
+  <a href="assets/tfoss.svg"><img src="assets/tfoss.svg" alt="TFOSS badge (SVG)" width="120"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="assets/tfoss.png"><img src="assets/tfoss.png" alt="TFOSS badge (PNG)" width="120"></a>
+</p>
+
+<p align="center">
+  <a href="assets/tfoss.svg">SVG</a> · <a href="assets/tfoss.png">PNG (1024 × 1024)</a>
+</p>
